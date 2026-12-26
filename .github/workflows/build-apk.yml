@@ -15,7 +15,7 @@ jobs:
       - name: Unzip Android project
         run: |
           mkdir -p proj
-          unzip -o ALI_CRAFT_3D_Android_Project.zip -d proj
+          unzip -o "$(ls *.zip | head -n 1)" -d proj
 
       - name: Download Three.js r128 (Offline)
         run: |
